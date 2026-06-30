@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Editor__G.T | Creative Portfolio</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .transition-all { transition: all 0.3s ease; }
+    </style>
+</head>
+<body class="bg-[#0f172a] text-slate-100 font-sans antialiased">
+
+    <!-- Navigation Bar -->
+    <nav class="fixed top-0 left-0 w-full bg-[#0f172a]/90 backdrop-blur-md z-50 border-b border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <div class="flex-shrink-0">
+                    <a href="#hero" class="text-xl font-bold tracking-wider text-white">EDITOR<span class="text-indigo-500">__G.T</span></a>
+                </div>
+                <!-- Desktop Navigation Deep Links -->
+                <div class="hidden md:flex space-x-8">
+                    <a href="#services" class="text-slate-300 hover:text-indigo-400 font-medium transition-all">Services</a>
+                    <a href="#portfolio" class="text-slate-300 hover:text-indigo-400 font-medium transition-all">Portfolio</a>
+                    <a href="#pricing" class="text-slate-300 hover:text-indigo-400 font-medium transition-all">Pricing & Payment</a>
+                    <a href="#contact" class="text-slate-300 hover:text-indigo-400 font-medium transition-all">Contact</a>
+                </div>
+                <div class="hidden md:flex items-center space-x-4">
+                    <a href="https://www.instagram.com/editor__g.t/" target="_blank" class="text-slate-400 hover:text-pink-500 text-lg transition-all">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a href="https://wa.me/919719228998?text=Hi%20Gagan,%20I'm%20interested%20in%20your%20services!" target="_blank" class="bg-indigo-600 hover:bg-indigo-500 text-white px-5 py-2 rounded-full font-medium text-sm transition-all shadow-lg shadow-indigo-600/20">
+                        <i class="fab fa-whatsapp mr-2"></i>Hire Me
+                    </a>
+                </div>
+                <!-- Mobile menu button -->
+                <div class="md:hidden">
+                    <button id="mobile-menu-btn" class="text-slate-400 hover:text-white focus:outline-none">
+                        <i class="fas fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile Dropdown Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-[#0f172a] border-b border-slate-800 px-4 pt-2 pb-4 space-y-2">
+            <a href="#services" class="block text-slate-300 hover:text-indigo-400 py-2">Services</a>
+            <a href="#portfolio" class="block text-slate-300 hover:text-indigo-400 py-2">Portfolio</a>
+            <a href="#pricing" class="block text-slate-300 hover:text-indigo-400 py-2">Pricing & Payment</a>
+            <a href="#contact" class="block text-slate-300 hover:text-indigo-400 py-2">Contact</a>
+            <div class="pt-2 flex flex-col gap-2">
+                <a href="https://www.instagram.com/editor__g.t/" target="_blank" class="block bg-gradient-to-r from-pink-600 to-purple-600 text-center text-white py-2 rounded-md font-medium"><i class="fab fa-instagram mr-2"></i>Follow on Instagram</a>
+                <a href="https://wa.me/919719228998" target="_blank" class="block bg-green-600 text-center text-white py-2 rounded-md font-medium"><i class="fab fa-whatsapp mr-2"></i>Primary WhatsApp</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="pt-32 pb-20 md:pt-40 md:pb-32 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <span class="text-xs font-semibold tracking-widest text-indigo-400 uppercase bg-indigo-500/10 px-3 py-1 rounded-full">Available for Freelance Projects</span>
+        <h1 class="mt-6 text-4xl sm:text-6xl font-extrabold tracking-tight text-white max-w-3xl mx-auto leading-tight">
+            High-End Digital Assets Crafted by <span class="text-transparent bg-clip-text bg-gradient-to-r from-indigo-400 to-pink-500">Gagan Tomar</span>
+        </h1>
+        <p class="mt-6 text-lg sm:text-xl text-slate-400 max-w-2xl mx-auto">
+            Providing high-retention video editing, flawless photo customization, professional graphic identity assets, and modern web layout design solutions.
+        </p>
+        <div class="mt-10 flex flex-col sm:flex-row justify-center items-center gap-4">
+            <a href="#portfolio" class="w-full sm:w-auto bg-slate-800 hover:bg-slate-700 text-white px-8 py-3.5 rounded-lg font-medium transition-all border border-slate-700">
+                Explore Creations
+            </a>
+            <a href="https://wa.me/919719228998" target="_blank" class="w-full sm:w-auto bg-green-600 hover:bg-green-500 text-white px-8 py-3.5 rounded-lg font-medium transition-all shadow-lg shadow-green-600/20 flex items-center justify-center gap-2">
+                <i class="fab fa-whatsapp text-lg"></i> Direct Consultation
+            </a>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 bg-slate-900/50 border-y border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="text-3xl font-bold tracking-tight text-white sm:text-4xl">Comprehensive Digital Services</h2>
+                <p class="mt-4 text-slate-400">Engineered to elevate your content architecture across high-growth online discovery pipelines.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Video Editing -->
+                <div class="bg-[#1e293b] p-6 rounded-xl border border-slate-800 hover:border-amber-500/50 transition-all group">
+                    <div class="w-12 h-12 bg-amber-500/10 rounded-lg flex items-center justify-center text-amber-400 text-xl mb-6 group-hover:bg-amber-600 group-hover:text-white transition-all">
+                        <i class="fas fa-video"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-3">Video Editing</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">Dynamic, retention-driven short-form and corporate edits. Optimized pacing, clean sound engineering, and premium pacing strategies.</p>
+                </div>
+
+                <!-- Graphic Design -->
+                <div class="bg-[#1e293b] p-6 rounded-xl border border-slate-800 hover:border-pink-500/50 transition-all group">
+                    <div class="w-12 h-12 bg-pink-500/10 rounded-lg flex items-center justify-center text-pink-400 text-xl mb-6 group-hover:bg-pink-600 group-hover:text-white transition-all">
+                        <i class="fas fa-bezier-curve"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-3">Graphic Design</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">Bold brand typography layouts, high-converting YouTube or social banners, and digital marketing materials focused on audience engagement.</p>
+                </div>
+
+                <!-- Photo Editing -->
+                <div class="bg-[#1e293b] p-6 rounded-xl border border-slate-800 hover:border-emerald-500/50 transition-all group">
+                    <div class="w-12 h-12 bg-emerald-500/10 rounded-lg flex items-center justify-center text-emerald-400 text-xl mb-6 group-hover:bg-emerald-600 group-hover:text-white transition-all">
+                        <i class="fas fa-sliders-h"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-3">Photo Editing</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">Advanced high-end manipulation, complex element composition, lighting correction, and custom creative visual filters.</p>
+                </div>
+
+                <!-- Web Designing -->
+                <div class="bg-[#1e293b] p-6 rounded-xl border border-slate-800 hover:border-indigo-500/50 transition-all group">
+                    <div class="w-12 h-12 bg-indigo-500/10 rounded-lg flex items-center justify-center text-indigo-400 text-xl mb-6 group-hover:bg-indigo-600 group-hover:text-white transition-all">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-3">Web Designing</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">Responsive, lightning-fast mockups and landing pages built to give your business operations a structured, professional digital presence.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Showcase Section -->
+    <section id="portfolio" class="py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-16">
+            <h2 class="text-3xl font-bold tracking-tight text-white sm:text-4xl">Featured Curation</h2>
+            <p class="mt-4 text-slate-400">High-fidelity production-grade mockups across professional media verticals.</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+            <!-- Video Production Item Box -->
+            <div class="bg-slate-900 rounded-xl overflow-hidden border border-slate-800 group hover:border-amber-500/30 transition-all">
+                <div class="h-64 bg-slate-800/60 flex flex-col items-center justify-center relative overflow-hidden p-6 text-center">
+                    <div class="absolute inset-0 bg-gradient-to-b from-transparent to-slate-950/80 group-hover:opacity-90 transition-all"></div>
+                    <i class="fas fa-film text-5xl text-amber-500/80 mb-4 group-hover:scale-110 transition-all duration-300 z-10"></i>
+                    <h4 class="text-lg font-semibold text-white z-10">Cinematic Video Production Showcase</h4>
+                    <p class="text-xs text-slate-400 mt-2 max-w-sm z-10">Click contact below to request access to my latest commercial reel, dynamic YouTube edits, and transition-heavy Instagram Reels/Shorts.</p>
+                </div>
+                <div class="p-6">
+                    <span class="text-xs font-semibold text-amber-400 uppercase tracking-wide">Video Production</span>
+                    <h3 class="text-xl font-bold text-white mt-2 mb-3">High-Retention Short Form Asset</h3>
+                    <p class="text-slate-400 text-sm">Dynamic audio sync combined with stylized color parameters to boost target audience retention matrix spikes completely.</p>
+                </div>
+            </div>
+
+            <!-- Photo Manipulation / Commercial Poster Box -->
+            <div class="bg-slate-900 rounded-xl overflow-hidden border border-slate-800 group hover:border-emerald-500/30 transition-all">
+                <div class="h-64 bg-slate-800/60 flex flex-col items-center justify-center relative overflow-hidden p-6 text-center">
+                    <div class="absolute inset-0 bg-gradient-to-b from-transparent to-slate-950/80 group-hover:opacity-90 transition-all"></div>
+                    <i class="fas fa-wand-magic-sparkles text-5xl text-emerald-500/80 mb-4 group-hover:scale-110 transition-all duration-300 z-10"></i>
+                    <h4 class="text-lg font-semibold text-white z-10">Advanced Photo Manipulation Reel</h4>
+                    <p class="text-xs text-slate-400 mt-2 max-w-sm z-10">Flawless background replacement, lightning enhancements, digital oil painting effect, and heavy multi-layered image blending work.</p>
+                </div>
+                <div class="p-6">
+                    <span class="text-xs font-semibold text-emerald-400 uppercase tracking-wide">Photo Manipulation</span>
+                    <h3 class="text-xl font-bold text-white mt-2 mb-3">Commercial Poster Campaign</h3>
+                    <p class="text-slate-400 text-sm">Advanced creative assets utilizing depth-of-field separation parameters alongside intricate tonal corrections.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing & Secure UPI Payments Section -->
+    <section id="pricing" class="py-20 bg-slate-900/50 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="text-3xl font-bold tracking-tight text-white sm:text-4xl">Budget Friendly Packages</h2>
+                <p class="mt-4 text-slate-400">Premium creative services at completely affordable options. Pay securely directly via your smartphone.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-stretch max-w-4xl mx-auto">
+                <!-- Standard Pricing Package -->
+                <div class="bg-[#1e293b] p-8 rounded-xl border border-slate-800 flex flex-col justify-between">
+                    <div>
+                        <h3 class="text-lg font-semibold text-white">Starter Digital Kit</h3>
+                        <p class="mt-4 text-sm text-slate-400">Excellent framework allocation strategy for fast high-quality media turnarounds.</p>
+                        <div class="mt-6 flex items-baseline text-white">
+                            <span class="text-3xl font-extrabold tracking-tight text-indigo-400">₹999</span>
+                            <span class="ml-1 text-sm font-semibold text-slate-400">/ project</span>
+                        </div>
+                        <ul class="mt-6 space-y-4 text-sm text-slate-300 border-t border-slate-800 pt-6">
+                            <li class="flex items-center"><i class="fas fa-check text-indigo-400 mr-3"></i> Premium Short Video Edit (Instagram Reels/Shorts)</li>
+                            <li class="flex items-center"><i class="fas fa-check text-indigo-400 mr-3"></i> Advanced Photo Retouching & Manipulation</li>
+                            <li class="flex items-center"><i class="fas fa-check text-indigo-400 mr-3"></i> High-Converting Thumbnail/Banner Asset</li>
+                            <li class="flex items-center"><i class="fas fa-check text-indigo-400 mr-3"></i> Direct WhatsApp Revisions Setup</li>
+                        </ul>
+                    </div>
+                    <a href="https://wa.me/919719228998?text=Hi%20Gagan,%20I%20want%20to%20order%20the%20Starter%20Digital%20Kit%20for%20999" target="_blank" class="mt-8 block w-full bg-indigo-600 hover:bg-indigo-500 text-center text-white py-2.5 rounded-lg font-medium transition-all text-sm shadow-md shadow-indigo-600/20">Select Package</a>
+                </div>
+
+                <!-- Interactive Instant Mobile UPI App Direct Link -->
+                <div class="bg-slate-950 p-8 rounded-xl border border-slate-800 flex flex-col justify-between">
+                    <div>
+                        <h3 class="text-lg font-semibold text-white flex items-center gap-2">
+                            <i class="fas fa-bolt text-emerald-400"></i> Smart Mobile UPI Pay
+                        </h3>
+                        <p class="mt-3 text-sm text-slate-400">
+                            Type your project milestone amount below to open any native UPI payment apps (GPay, PhonePe, Paytm, BHIM) instantly on your smartphone device.
+                        </p>
+                        <div class="mt-6 space-y-4">
+                            <div>
+                                <label class="block text-xs font-semibold uppercase tracking-wider text-slate-400 mb-2">Invoice Amount (INR)</label>
+                                <input id="upi-amount" type="number" value="999" placeholder="e.g. 999" class="w-full bg-slate-900 border border-slate-800 rounded-lg px-4 py-2.5 text-white focus:outline-none focus:border-indigo-500 text-sm">
+                            </div>
+                            <button onclick="executeUPILink()" class="w-full bg-emerald-600 hover:bg-emerald-500 text-white py-2.5 rounded-lg text-sm font-semibold tracking-wide transition-all flex items-center justify-center gap-2 shadow-lg shadow-emerald-600/10">
+                                <i class="fas fa-wallet"></i> Pay via Mobile UPI App
+                            </button>
+                        </div>
+                    </div>
+                    <div class="mt-6 pt-6 border-t border-slate-900 text-center">
+                        <span class="text-xs text-slate-500"><i class="fas fa-shield-alt mr-1"></i> ID Verified Node: 9720477272@fam</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form & Reach Out Pipelines Section -->
+    <section id="contact" class="py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+            <div>
+                <h2 class="text-3xl font-bold tracking-tight text-white sm:text-4xl">Initiate Collaboration</h2>
+                <p class="mt-4 text-slate-400 max-w-md">
+                    Have custom production assets requirements ready? Secure quick confirmation turnarounds via instant electronic messaging systems or explicit email documentation pipelines.
+                </p>
+
+                <div class="mt-8 space-y-4">
+                    <div class="flex items-center gap-4">
+                        <div class="w-10 h-10 bg-slate-800 rounded-lg flex items-center justify-center text-slate-400"><i class="fas fa-envelope"></i></div>
+                        <div>
+                            <span class="block text-xs uppercase font-medium tracking-wider text-slate-500">Corporate Email</span>
+                            <a href="mailto:gt237531@email.com" class="text-slate-300 hover:text-indigo-400 transition-all text-sm font-medium">gt237531@email.com</a>
+                        </div>
+                    </div>
+                    <div class="flex items-center gap-4">
+                        <div class="w-10 h-10 bg-green-500/10 rounded-lg flex items-center justify-center text-green-400"><i class="fab fa-whatsapp"></i></div>
+                        <div>
+                            <span class="block text-xs uppercase font-medium tracking-wider text-slate-500">Primary Hotline (WhatsApp)</span>
+                            <a href="https://wa.me/919719228998" target="_blank" class="text-slate-300 hover:text-green-400 transition-all text-sm font-medium">+91 97192 28998</a>
+                        </div>
+                    </div>
+                    <div class="flex items-center gap-4">
+                        <div class="w-10 h-10 bg-green-500/10 rounded-lg flex items-center justify-center text-green-400"><i class="fab fa-whatsapp"></i></div>
+                        <div>
+                            <span class="block text-xs uppercase font-medium tracking-wider text-slate-500">Backup Operations Hotline</span>
+                            <a href="https://wa.me/919720477272" target="_blank" class="text-slate-300 hover:text-green-400 transition-all text-sm font-medium">+91 97204 77272</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Email Processing Form Component -->
+            <div class="bg-slate-900 border border-slate-800 rounded-xl p-8 shadow-2xl">
+                <!-- Replace with your chosen endpoint ID from Formspree, Formbold, etc. -->
+                <form action="https://formspree.io/f/your_endpoint_id" method="POST" class="space-y-6">
+                    <div>
+                        <label for="name" class="block text-xs font-semibold uppercase tracking-wider text-slate-400 mb-2">Client Identifier Name</label>
+                        <input type="text" id="name" name="name" required class="w-full bg-[#1e293b] border border-slate-800 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-indigo-500 transition-all text-sm" placeholder="e.g. Brandon Stark">
+                    </div>
+                    <div>
+                        <label for="email" class="block text-xs font-semibold uppercase tracking-wider text-slate-400 mb-2">Return Mail Routing Path</label>
+                        <input type="email" id="email" name="email" required class="w-full bg-[#1e293b] border border-slate-800 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-indigo-500 transition-all text-sm" placeholder="client@company.com">
+                    </div>
+                    <div>
+                        <label for="message" class="block text-xs font-semibold uppercase tracking-wider text-slate-400 mb-2">Project Asset Guidelines</label>
+                        <textarea id="message" name="message" rows="4" required class="w-full bg-[#1e293b] border border-slate-800 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-indigo-500 transition-all text-sm resize-none" placeholder="Provide raw asset sizing definitions, structural editing guidelines, and delivery milestone targets..."></textarea>
+                    </div>
+                    <button type="submit" class="w-full bg-indigo-600 hover:bg-indigo-500 text-white font-medium py-3 rounded-lg text-sm tracking-wide transition-all shadow-lg shadow-indigo-600/10">
+                        Transmit Documentation Brief
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Area -->
+    <footer class="border-t border-slate-800 bg-slate-950/80 py-8 text-center text-xs text-slate-500">
+        <div class="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-4">
+            <p>&copy; 2026 Editor__G.T (Gagan Tomar). All operational workflow rights reserved.</p>
+            <div class="flex space-x-6">
+                <a href="https://www.instagram.com/editor__g.t/" target="_blank" class="hover:text-pink-500 transition-all"><i class="fab fa-instagram"></i> Instagram</a>
+                <a href="#services" class="hover:text-slate-300 transition-all">Services</a>
+                <a href="#pricing" class="hover:text-slate-300 transition-all">Payments</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Logic Processing Script Element Container -->
+    <script>
+        // Toggle mobile navigation visibility properties
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        document.querySelectorAll('#mobile-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // UPI deep link router execution
+        function executeUPILink() {
+            const amountVal = document.getElementById('upi-amount').value;
+            if (!amountVal || amountVal <= 0) {
+                alert("Please declare a valid operational numeric value configuration prior to triggering gateway initialization.");
+                return;
+            }
+
+            const upiAddress = "9720477272@fam"; 
+            const payeeBusinessName = "Gagan Tomar"; 
+            const paymentAnnotation = "Creative Media Services Retainer";
+            const billingCurrency = "INR";
+
+            const structuredURI = `upi://pay?pa=${encodeURIComponent(upiAddress)}&pn=${encodeURIComponent(payeeBusinessName)}&am=${encodeURIComponent(amountVal)}&cu=${encodeURIComponent(billingCurrency)}&tn=${encodeURIComponent(paymentAnnotation)}`;
+            
+            window.location.href = structuredURI;
+        }
+    </script>
+</body>
+</html>
